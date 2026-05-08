@@ -345,9 +345,9 @@ body{font-family:'Noto Sans KR',sans-serif;background:var(--dark);color:var(--wh
   <div class="event-card reveal">
     <div class="event-card-badge">🀄 COMING SOON</div>
     <div class="event-card-title">중국 문화 체험전</div>
-    <div class="event-card-month">2025년 5월</div>
+    <div class="event-card-month">2026년 5월</div>
     <div class="event-card-date">13</div>
-    <div class="event-card-month">화요일</div>
+    <div class="event-card-month">수요일</div>
     <div class="event-card-tags">
       <span class="event-tag">📸 포토존</span>
       <span class="event-tag">🧋 버블티 카페</span>
@@ -357,7 +357,7 @@ body{font-family:'Noto Sans KR',sans-serif;background:var(--dark);color:var(--wh
 </section>
 
 <footer class="footer">
-  <p>효자고등학교 중국어부 · 2025 문화체험전</p>
+  <p>효자고등학교 중국어부 · 2026 문화체험전</p>
   <p style="margin-top:4px;">#중국어는_필수 &nbsp; #나의_미래언어</p>
 </footer>
 
